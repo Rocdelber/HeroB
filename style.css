@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+:root{
+    --bg: #000000;
+    --blue: #4f9bc4;
+    --red: #e5332a;
+    --black: #000000;
+    --green: #457544;
+}
+
+/* Estilos base (mobile first) */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Roboto Flex', sans-serif;
+    background-color: var(--bg);
+}
+
+.container {
+    padding: 16px;
+    min-height: 100vh;
+}
+
+.titulo {
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 1;
+    text-align: center;
+}
+
+
+.parrafo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1.1;
+    text-align: center;
+    width: 90%;
+    z-index: 2;
+    margin-bottom: 0; /* asegurar que no hay margen */
+     font-variation-settings: 'wght' 400, 'wdth' 100;
+    animation: fontAnimation 2s infinite ease-in-out;
+    color: white;
+}
+
+@keyframes fontAnimation {
+    0% { font-variation-settings: 'wght' 400, 'wdth' 100; }
+    50% { font-variation-settings: 'wght' 700, 'wdth' 125; }
+    100% { font-variation-settings: 'wght' 400, 'wdth' 100; }
+}
+
+.descarga {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: var(--red);
+    color: white;
+    border: none;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: absolute; /* posicionar respecto al hero */
+    bottom: 10%; /* ajustar posición desde abajo */
+    left: auto;
+    right: 5%;
+    transform: translateX(0);
+    z-index: 2;
+    font-size: 14px;
+}
+
+@media (min-width: 1024px) {
+    .descarga {
+        width: 120px;
+        height: 120px;
+        font-size: 18px;
+        right: 10%;
+    }
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    gap: 0; /* eliminar gap */
+}
+
+/* Desktop (1024px y superior) */
+@media (min-width: 1024px) {
+    .container { 
+        padding: 32px;
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+    .titulo { 
+        font-size: 75px;
+        position: absolute;
+        top: 32px;
+        left: 32px;
+    }
+    .parrafo { 
+        font-size: 85px;
+        width: 80%;
+        line-height: 1.1;
+    }
+    .descarga { 
+        margin-top: 20px; /* reducido de 40px */
+        font-size: 30px;
+        padding: 15px 45px;
+        right: 10%;
+    }
+    .hero {
+        min-height: 80vh; /* reducido de 90vh */
+    }
+}
+
+/* Clases de color (existentes) */
+.color-black {
+    color: white;
+}
+.color-red {
+    color: white;
+}
+.color-blue {
+    color: white;
+}
+.color-green {
+    color: white;
+}
+
+/* Ajustes responsive */
+@media (max-width: 1440px) {
+    .linea1 { margin-bottom: 0.15em; }
+}
+
+@media (max-width: 400px) {
+    .linea1 { margin-bottom: 0.05em; }
+}
+
+
